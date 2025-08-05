@@ -1,0 +1,17 @@
+Data preparation(preprocessing):
+step 1:
+-------
+Tokenization:Breaking down text into smaller units(token) such as word ,pharases,or subword units 
+
+step 2:
+-------
+stemming/lemmatization :reducing words to their base or root form (eg:"running","ran","runs", to "run")
+Lemmations is more sophisticated as it considers context 
+
+Lowercasting:Converting all text to lowercase for uniformity 
+stopword removal:Eliminating common words (eg,"the","i","and") the 
+Punctuation removal:Removing Punctuation marks
+
+text normalization :standarizing text format ,including handing spell
+step 3:
+-----

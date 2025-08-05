@@ -1,0 +1,7 @@
+ipykernel
+streamlit
+pandas
+seaborn
+nltk
+scikit-learn
+numpy
